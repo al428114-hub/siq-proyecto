@@ -17,4 +17,4 @@ def main() -> None:
         "noviembre",
         "diciembre",
     )
-    print(f"Hola, Santiago Blasco. Hoy es {hoy.day} de {meses[hoy.month - 1]} de {hoy.year}.")
+    print(f"Hola, Santiago Blasco Vega. Hoy es {hoy.day} de {meses[hoy.month - 1]} de {hoy.year}.")
